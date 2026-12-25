@@ -1,0 +1,13 @@
+# Original symbol, replacement, optional host definition.
+_fopen _yopen
+_fclose _yclose
+_fread _yread
+_fseek _yseek
+_ftell _ytell
+_exit _yxit
+_abort _ybort
+_glShaderSource _ygShaderSource
+_glVertexAttribPointer _ygVertexAttribPointer
+_glDrawElements _ygDrawElements
+_NSSearchPathForDirectoriesInDomains _YoghourtPathForDirectoriesInDomains
+UIFont YGFont _OBJC_CLASS_$_YGFont

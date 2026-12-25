@@ -1,0 +1,6 @@
+# 文档只保留 README，其他 markdown 一律不入库
+*.md
+*.DS_Store
+!README.md
+
+/SDK/
