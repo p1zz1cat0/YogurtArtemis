@@ -1,9 +1,9 @@
 cmake_minimum_required(VERSION 3.20)
+set(CMAKE_OSX_DEPLOYMENT_TARGET "14.0" CACHE STRING "Minimum macOS version")
 project(Artemis LANGUAGES CXX OBJCXX)
 
 set(CMAKE_CXX_STANDARD 23)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
-set(CMAKE_OSX_DEPLOYMENT_TARGET "15.6")
 
 set(YOGHOURT_SPATIAL_PRESENTER_DIR "" CACHE PATH
     "Path to Yoghourt's shared SpatialPresenter sources")
